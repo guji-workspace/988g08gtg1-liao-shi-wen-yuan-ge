@@ -3,8 +3,8 @@ book_id: 988g08gtg1
 title: 遼史（欽定四庫全書·文淵閣本）
 ws_repo: guji-workspace/988g08gtg1-liao-shi-wen-yuan-ge
 goal: 体检            # 用户 2026-12-04 定：二十四史除汉书外全部开书，只做到体检（1e），不跑识别、落字、上站
-pilot_vols: []        # 先行册，待体检后与用户定
-vols: {planned: 14, registered: 0}
+pilot_vols: [01,02,10,12]        # 先行册，待体检后与用户定
+vols: {planned: 14, registered: 4}
 reference: {source: "殆知阁 daizhige 0289.jsonl，只取书目「遼史」"}
 pins: {cv: null, groups: null, code: null}
 glyph_borrow: [glyphlib-wyg-v1]
