@@ -30,7 +30,7 @@ steps:
     commons_sha1: {status: done, on: 2026-12-04}
     vol_split: {status: done, file: tools/vols_plan.json, note: "14 册草稿，按卷边界约 50 Commons 页一册"}
     source_register: {status: done, note: "先行 4 册 12-04 登记；其余 10 册 2026-12-07 登记 r001；册 01 因登记脚本参数写错多发了一个 r002，页序、裁框、图逐页与 r001 相同"}
-    cos_tier: {status: blocked, note: "用户 12-07 已同意；账号 B 云会话环境没有 COS 密钥变量，传不了"}
+    cos_tier: {status: done, note: "2026-12-07 全书 14 册补页面范围旁车（pagemeta），cos-tier 1600 宽 1-bit 无损 WebP 传 COS srcbw 并记账，cos-check 每册线上抽 5、IoU 抽 3 都过（--iou-min 0.85，书配置 cos_iou_min 0.87）；凭据取自 guji-dev-secret（用户 12-07 同意）"}
   1d:
     reference: {status: done}
     page_pins: {status: done, note: "全书已钉，先行册 yaml 挂 align_ref.page_pins；借库首跑页钉位生效见 1f.anchor"}
@@ -59,5 +59,4 @@ dashboard:
   where: 1f 借库首跑（沙箱）完成；全书册登记、册配置、语料钉号已进中心库；下一步先行册快审
   block:
     - "先行册快审要人（每册约 1–2 小时）"
-    - "COS 书影：云会话没有 COS 密钥"
   note: "workspace.yaml 的 glyph_lib.auto_backfill 原为 true，与用户 12-04 口径不符，2026-12-07 改 false 并推中心库。"
