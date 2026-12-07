@@ -46,7 +46,7 @@ steps:
       how: "本机沙箱（cv 0.10.31 按册钉版本，wenyuange@7，借 glyphlib-wyg-v1 只读副本；GUJI_PRODUCTS_DIR／GLYPH_DB／FEEDBACK_DIR 指沙箱，AUTO_BACKFILL=0、AUTO_ONLINE_LISTS=0，--no-pack）；未存包、未入库、未标 main"
       vols:
         "01": {status: pending, note: "本轮没跑到"}
-        "02": {status: pending, note: "本轮没跑到"}
+        "02": {role: 本纪, pages: 202, cells: 28748, admit_rate: "97.82%", body_rate: "97.82%", pending: 628, seg_need_pin_cols: 138, not_anchored_pages: 13, exit_rate_ok: true}
         "10": {status: pending, note: "本轮没跑到"}
         "12": {role: 列传, pages: 197, cells: 27208, admit_rate: "98.25%", body_rate: "98.25%", pending: 476, seg_need_pin_cols: 89, not_anchored_pages: 14, exit_rate_ok: true}
       exit_check: "见各册 exit_rate_ok；切分错与快审未过，第一步出口未到"
